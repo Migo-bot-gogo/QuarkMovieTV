@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.QuarkMovieTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0B0E14</item>
+        <item name="android:colorPrimary">#FF3B82F6</item>
+        <item name="android:colorAccent">#FFF59E0B</item>
+    </style>
+</resources>
